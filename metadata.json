@@ -1,0 +1,6 @@
+{
+  "name": "VINI AI",
+  "description": "Sistema de chat de programação extrema cyberpunk, otimizado para rodar com backend em Python FastAPI e frontend interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
